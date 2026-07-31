@@ -26,7 +26,6 @@ class _SignupPageState extends State<SignupPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(),
       body: Padding(
         padding: const EdgeInsets.all(15),
         child: Column(
@@ -51,7 +50,7 @@ class _SignupPageState extends State<SignupPage> {
             SizedBox(height: 2),
             RichText(
               text: TextSpan(
-                style: Theme.of(context).textTheme.titleMedium,
+                style: Theme.of(context).textTheme.titleSmall,
                 text: "Already Ahve a Account? ",
                 children: [
                   TextSpan(

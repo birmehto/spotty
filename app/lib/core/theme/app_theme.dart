@@ -9,9 +9,8 @@ class AppTheme {
   );
   static final appDarkTheme = ThemeData.dark().copyWith(
     scaffoldBackgroundColor: AppPallete.backgroundColor,
-
     inputDecorationTheme: InputDecorationTheme(
-      contentPadding: EdgeInsetsGeometry.all(20),
+      contentPadding: EdgeInsetsGeometry.all(15),
       enabledBorder: _border(AppPallete.borderColor),
       focusedBorder: _border(AppPallete.gradient2),
     ),

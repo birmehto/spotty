@@ -6,7 +6,7 @@ class GradientButton extends StatelessWidget {
     super.key,
     required this.text,
     this.onPressed,
-    this.height = 55,
+    this.height = 50,
     this.width = double.infinity,
     this.borderRadius = 12,
     this.isLoading = false,
