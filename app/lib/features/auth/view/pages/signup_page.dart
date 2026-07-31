@@ -45,16 +45,16 @@ class _SignupPageState extends State<SignupPage> {
               controller: passwordController,
               isObscure: true,
             ),
-            SizedBox(height: 5),
+            SizedBox(height: 2),
             GradientButton(text: 'Sign Up', onPressed: () {}),
             SizedBox(height: 2),
             RichText(
               text: TextSpan(
                 style: Theme.of(context).textTheme.titleSmall,
-                text: "Already Ahve a Account? ",
+                text: "Already have a account? ",
                 children: [
                   TextSpan(
-                    text: "Sign Up",
+                    text: "Login In",
                     style: TextStyle(color: AppPallete.gradient2),
                   ),
                 ],

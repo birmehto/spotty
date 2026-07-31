@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:spotty/core/theme/app_theme.dart';
 
-import 'features/auth/view/pages/signup_page.dart';
+import 'features/auth/view/pages/login_page.dart';
 
 void main() {
   runApp(ProviderScope(child: App()));
@@ -13,6 +13,6 @@ class App extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(theme: AppTheme.appDarkTheme, home: SignupPage());
+    return MaterialApp(theme: AppTheme.appDarkTheme, home: LoginPage());
   }
 }
