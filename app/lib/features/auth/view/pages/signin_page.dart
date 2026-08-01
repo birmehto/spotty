@@ -4,14 +4,14 @@ import '../../../../core/theme/app_pallet.dart';
 import '../widgets/custome_field.dart';
 import '../widgets/gradient_buttion.dart';
 
-class LoginPage extends StatefulWidget {
-  const LoginPage({super.key});
+class SignInPage extends StatefulWidget {
+  const SignInPage({super.key});
 
   @override
-  State<LoginPage> createState() => _LoginPageState();
+  State<SignInPage> createState() => _SignInPageState();
 }
 
-class _LoginPageState extends State<LoginPage> {
+class _SignInPageState extends State<SignInPage> {
   final emailController = TextEditingController();
   final passwordController = TextEditingController();
 
@@ -33,7 +33,7 @@ class _LoginPageState extends State<LoginPage> {
           crossAxisAlignment: CrossAxisAlignment.center,
           children: [
             Text(
-              "LogIn.",
+              "Sign In.",
               style: TextStyle(fontSize: 40, fontWeight: FontWeight.bold),
             ),
             SizedBox(height: 10),
@@ -49,7 +49,7 @@ class _LoginPageState extends State<LoginPage> {
             RichText(
               text: TextSpan(
                 style: Theme.of(context).textTheme.titleSmall,
-                text: "Dont have a account? ",
+                text: "Don't have a account? ",
                 children: [
                   TextSpan(
                     text: "Sign Up",
